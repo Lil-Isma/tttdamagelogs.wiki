@@ -11,4 +11,4 @@
 
 Last updated: 07/09/2017
 
-Added or changed translation names will be posted were
+Added or changed translation names will be posted here
