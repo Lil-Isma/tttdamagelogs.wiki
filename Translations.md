@@ -5,6 +5,7 @@
 * English ([Tommy228](https://github.com/Tommy228/))
 * German ([MinIsMin](https://github.com/MinIsMin/))
 * French ([Tommy228](https://github.com/Tommy228/))
+* Russian ([iagrib](https://github.com/iagrib/))
 
 
 ### Notes for translators
