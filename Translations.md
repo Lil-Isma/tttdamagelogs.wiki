@@ -10,6 +10,8 @@
 
 ### Notes for translators
 
-Last updated: 07/09/2017
+Added, changed or removed translation names will be posted here - Last updated: **09/09/2017**
 
-Added or changed translation names will be posted here
+
+09/09/2017:
+   - Added report translation strings ([english.lua#L285-L288](https://github.com/Tommy228/TTTDamagelogs/blob/719f9625e33cd9bf52dfeba424f13af42c5f47aa/lua/damagelogs/shared/lang/english.lua#L285-L288))
