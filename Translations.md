@@ -6,6 +6,7 @@
 * German ([MinIsMin](https://github.com/MinIsMin/))
 * French ([Tommy228](https://github.com/Tommy228/))
 * Russian ([iagrib](https://github.com/iagrib/))
+* Polish ([jakbu](https://github.com/jakbu))
 
 
 ### Notes for translators
