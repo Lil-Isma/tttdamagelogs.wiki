@@ -11,13 +11,13 @@
 
 ### Notes for translators
 
-Added, changed or removed translation names will be posted here - Last updated: **10/12/2017** (dd.mm.yyyy)
+Added, changed or removed translation names will be posted here - Last updated: **10/12/2017**
 
 
 10/12/2017:
    - Added recording translation strings ([english.lua#L316-L317](https://github.com/Tommy228/TTTDamagelogs/blob/82b7ed1e2af1f5ed5fc449960b805dd2ca68282e/lua/damagelogs/shared/lang/english.lua#L311-L312))
    - Added RDM Manager translation strings ([english.lua#L288-L315](https://github.com/Tommy228/TTTDamagelogs/blob/82b7ed1e2af1f5ed5fc449960b805dd2ca68282e/lua/damagelogs/shared/lang/english.lua#L288-L315))
-   - Removed "DMDeathScene" and "Automatic" in all languages as they aren't used anymore
+   - Removed "RDMDeathScene" and "Automatic" in all languages as they aren't used anymore
    - Added "ForcedLanguage" ([english.lua#L354](https://github.com/Tommy228/TTTDamagelogs/commit/5c0408d66668f1b9e8dd1b7b1bd4dff6095211cb#diff-6940f285e832ca0f5fa5c968d692bf3f))
 
 12/09/2017:
