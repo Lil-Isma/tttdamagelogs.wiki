@@ -11,8 +11,14 @@
 
 ### Notes for translators
 
-Added, changed or removed translation names will be posted here - Last updated: **10/12/2017**
+Added, changed or removed translation names will be posted here - Last updated: **16/12/2017**
 
+
+16/12/2017:
+   - Modified 'HasAnsweredReport' and 'HasCanceledReport' to use '%s' ([english.lua#L140-L141](https://github.com/Tommy228/TTTDamagelogs/commit/6be0dd78049a61a907aa633f70f35af7e0ed5a1d#diff-6940f285e832ca0f5fa5c968d692bf3fR140))
+   - Added four rdm manager language strings ([english.lua#L315-L318](https://github.com/Tommy228/TTTDamagelogs/commit/6be0dd78049a61a907aa633f70f35af7e0ed5a1d#diff-6940f285e832ca0f5fa5c968d692bf3fR315))
+   - Removed 'NotClaimedYet', 'YouCancelReport', 'YouKeepReport' and 'NoMercyForYou' in all languages
+   - Added 'drownings event' translation strings ([commit change](https://github.com/Tommy228/TTTDamagelogs/commit/c594baa8f6a955e9ff6fb396220c30ad906162cd#diff-6940f285e832ca0f5fa5c968d692bf3f))
 
 10/12/2017:
    - Added recording translation strings ([english.lua#L316-L317](https://github.com/Tommy228/TTTDamagelogs/blob/82b7ed1e2af1f5ed5fc449960b805dd2ca68282e/lua/damagelogs/shared/lang/english.lua#L311-L312))
