@@ -11,8 +11,12 @@
 
 ### Notes for translators
 
-Added, changed or removed translation names will be posted here - Last updated: **16/12/2017**
+Added, changed or removed translation names will be posted here - Last updated: **26/12/2017**
 
+26/12/2017:
+   - Added 'Players' and 'Administrators' translation strings ([english.lua#L239-L240](https://github.com/Tommy228/TTTDamagelogs/commit/e4daa3e4d43102e35cc34b130d27d9492f223885#diff-6940f285e832ca0f5fa5c968d692bf3f))
+   - Removed 'To' in all languages
+   - Modified 'HasSetReport' to use '%s' ([english.lua#L132](https://github.com/Tommy228/TTTDamagelogs/commit/8af8c67f07dca7749dd8363bf31110722906c314#diff-6940f285e832ca0f5fa5c968d692bf3f))
 
 16/12/2017:
    - Modified 'HasAnsweredReport' and 'HasCanceledReport' to use '%s' ([english.lua#L140-L141](https://github.com/Tommy228/TTTDamagelogs/commit/6be0dd78049a61a907aa633f70f35af7e0ed5a1d#diff-6940f285e832ca0f5fa5c968d692bf3fR140))
