@@ -11,7 +11,10 @@
 
 ### Notes for translators
 
-Added, changed or removed translation names will be posted here - Last updated: **28/12/2017**
+Added, changed or removed translation names will be posted here - Last updated: **17/02/2018**
+
+17/02/2018:
+   - Added Discord translation string ([english.lua#L400-L403](https://github.com/Tommy228/tttdamagelogs/commit/aacc70ecdd59993dc60918d8f1f75c5be7317551#diff-6940f285e832ca0f5fa5c968d692bf3fR400))
 
 28/12/2017:
    - Added 'C4Exploded' translation string ([english.lua#L150](https://github.com/Tommy228/TTTDamagelogs/commit/5f51bee4a128751209aa7707600f48c380228164#diff-6940f285e832ca0f5fa5c968d692bf3f))
